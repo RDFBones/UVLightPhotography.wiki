@@ -7,14 +7,13 @@ Furthermore, FrCranMetr is enriched with detailed information on the landmarks u
 
 ## Wiki index
 The structure of the FrCranMetr ontology is based on the concept of RDFBones extensions first elaborated in the extension FrSexEst. Thus, this wiki is shorter than the [FrSexEst wiki](https://github.com/RDFBones/FrSexEst/wiki) and focuses more on the anthropological workflow. Readers interested in developing their own extension should rather have a look at the [FrSexEst wiki](https://github.com/RDFBones/FrSexEst/wiki) which discusses some technical as well as philosophical/ontological issues related to extension writing. This wiki covers the following topics:
-* [Anthropological background](https://github.com/RDFBones/FrDentStat/wiki/Anthropological-background)
-* [General structure of FrDentStat](https://github.com/RDFBones/FrDentStat/wiki/General-structure-of-FrDentStat)
-* [Investigation planning](https://github.com/RDFBones/FrDentStat/wiki/Investigation-planning)
-     - [Study design](https://github.com/RDFBones/FrDentStat/wiki/Study-design)
-* [Study design execution](https://github.com/RDFBones/FrDentStat/wiki/Study-design-execution)
-     - [Specimen collection](https://github.com/RDFBones/FrDentStat/wiki/Specimen-collection)
-     - [Data collection](https://github.com/RDFBones/FrDentStat/wiki/Data-collection)
-* [Conclusion](https://github.com/RDFBones/FrDentStat/wiki/Conclusion)
+* [General structure of FrUVLamp](https://github.com/RDFBones/UVLightPhotography/wiki/General-structure-of-FrUVLamp)
+* [Investigation planning](https://github.com/RDFBones/UVLightPhotography/wiki/Investigation-planning)
+     - [Study design](https://github.com/RDFBones/UVLightPhotography/wiki/Study-design)
+* [Study design execution](https://github.com/RDFBones/UVLightPhotography/wiki/Study-design-execution)
+     - [Specimen collection](https://github.com/RDFBones/UVLightPhotography/wiki/Specimen-collection)
+     - [Data collection](https://github.com/RDFBones/UVLightPhotography/wiki/Data-collection)
+* [Conclusion](https://github.com/RDFBones/UVLightPhotography/wiki/Conclusion)
 
 The network graphs shown in this wiki follow the [key to symbols in network graphs](https://github.com/RDFBones/RDFBones-O/wiki/Network-graph-legend) defined in the RDFBones-O wiki.
 
